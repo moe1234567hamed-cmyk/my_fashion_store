@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>فاشن برو - متجرك المفضل</title>
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="logo">FASHION<span>PRO</span></div>
+      <div class="search-box">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="ابحث عن أحدث الموديلات..."
+        />
+        <button>بحث</button>
+      </div>
+      <div class="cart-btn" onclick="window.location.href = '/checkout'">
+        🛒 السلة (<span id="cartCount">0</span>)
+      </div>
+    </header>
+
+    <nav>
+      <a href="#men">رجال</a>
+      <a href="#women">نساء</a>
+      <a href="#kids">أطفال</a>
+    </nav>
+
+    <main class="container">
+      <h2 id="men">قسم الرجال</h2>
+      <div class="product-card">
+        <div class="cover">👖</div>
+        <h3>بنطلون جينز</h3>
+        <p class="price">450 ج.م</p>
+        <button class="add-btn">أضف للسلة</button>
+      </div>
+
+      <div class="product-card">
+        <div class="cover">👔</div>
+        <h3>قميص رسمي</h3>
+        <p class="price">450 ج.م</p>
+        <button class="add-btn">أضف للسلة</button>
+      </div>
+      <h2 id="kids">قسم الاطفال</h2>
+      <div class="product-grid">
+        <div class="product-card">
+          <div class="cover kids-bg">👕</div>
+          <h3>قميص أزرق أنيق</h3>
+          <p class="price">450 ج.م</p>
+          <button class="add-btn">أضف للسلة</button>
+        </div>
+      </div>
+      <h2 id="women">قسم النساء</h2>
+      <div class="product-grid">
+        <div class="product-card">
+          <div class="cover women-bg">👗</div>
+          <h3>فستان أزرق أنيق</h3>
+          <p class="price">600 ج.م</p>
+          <button class="add-btn">أضف للسلة</button>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <p>حقوق النشر © 2026 - متجر فاشن برو</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+  </body>
+</html>
